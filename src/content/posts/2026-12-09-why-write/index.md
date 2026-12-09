@@ -35,5 +35,8 @@ I make three propositions, each of which will be elaborated below:
 
 Before we go on, given that I also happen to be the primary maintainer of Wren, I suppose that this stance may also form the foundation of a policy on contribution and AI usage (which currently does not exist).
 While I am not naturally inclined towards laying down decrees, I do recognise that I have a significant level of influence on the direction of the project.
+So, this post is also partly written with the aim of starting to tease out some axioms upon which we can build.
+
+(To be continued...)
 
 [^1]: I use the singular pronoun 'I' not to imply that all the work was done by me; [many valuable contributions were made by others](https://github.com/JuliaBayes/Wren.jl/graphs/contributors), but the primary maintainer _is_ me, so a majority of the code went through me at some point.
