@@ -92,6 +92,7 @@ Despite many attempts to move away from that definition, none of them succeeded,
 
 Unfortunately, on projects where development has now been mostly driven by bots, I think that we lose the ability to connect with the people we're actually working with, and to genuinely feel like we are working towards a shared goal.
 This goes both ways (and I've indeed been on both sides of it): if [maintainers only respond with AI](https://github.com/sefffal/PairPlots.jl/issues/80) it can really feel like my work is not valued, and conversely [if contributors only respond with AI](https://github.com/TuringLang/Turing.jl/pull/2740) it feels rude and a massive waste of my time as I could probably prompt Claude or even handwrite the code faster.
+This isn't the sort of experience I want people to have when working on Wren.[^oss]
 
 I don't yet know the _exact_ boundaries that I would draw for a contributing / AI usage policy.
 But I think that we can't start from a perspective of 'LLM code is low-quality', because it _has_ improved rapidly, and there may well come a day where it is very high-quality—but even in that universe, I would still not want to engage in a project where I don't feel respected.
@@ -130,5 +131,7 @@ It's therefore likely—although I would love to be proven wrong—that developm
 [^selfbelief]: I do recognise that it takes some level of self-belief (or, perhaps, arrogance!) to make this claim. However, I think that it's not unfair for me to have such a professional opinion. I refer the doubters to my CV :).
 
 [^homework]: You might ask why one might want to get rid of a policy forbidding one-sided questions. There were many, in my opinion, noble reasons. One was that it was often unjustly applied to questions that were deemed 'too basic' to spend time on. Another more fundamental one was that Stack Exchange was supposed to be more like Wikipedia, in that its aims were to curate a set of knowledge. The 'help others' aspect of it was really a side-benefit. Thus, you *should* have felt positive about contributing knowledge, regardless of how much 'effort' the counterparty brought to the table.
+
+[^oss]: In fact, I have some kind of hope that Wren will _explicitly_ be a place that invites people, especially underrepresented groups, to learn to do open-source contributions. Part of my motivation for making Wren was to have a project of my own where I could do such 'side quests'. That's a story for another time, and I don't know if it will happen, but a project with heavy AI usage is bound to give exactly the opposite impression.
 
 [^haskell]: Although, see also [Simon Peyton Jones's keynote talk at JuliaCon 2026](https://youtu.be/uHlT5sFejXM?t=1162) where he notes that a strategy of '(avoid success) at all costs' might have benefits too.
