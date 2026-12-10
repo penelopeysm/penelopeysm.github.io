@@ -6,7 +6,7 @@ tags: ["programming"]
 
 ## Introduction
 
-Outside of my work I still work on a lot of open-source software
+Outside of my work I still work on a lot of open-source software.
 The past month(ish) has been a real whirlwind in trying to get our 'new' probabilistic programming library, [Wren.jl](https://github.com/JuliaBayes/Wren.jl), ready for 'public release'.
 (The interested reader can find more about this in [the introductory blog post](https://juliabayes.org/news/posts/2026-12-01-announcing-wren/).)
 
