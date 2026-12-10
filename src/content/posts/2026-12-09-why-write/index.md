@@ -95,7 +95,8 @@ This goes both ways (and I've indeed been on both sides of it): if [maintainers 
 This isn't the sort of experience I want people to have when working on Wren.[^oss]
 
 I don't yet know the _exact_ boundaries that I would draw for a contributing / AI usage policy.
-But I think that we can't start from a perspective of 'LLM code is low-quality', because it _has_ improved rapidly, and there may well come a day where it is very high-quality—but even in that universe, I would still not want to engage in a project where I don't feel respected.
+But I think that we cannot solely focus on the 'LLM code is low-quality' point, because LLM code _has_ improved at a frightening pace, and there may well come a day where it is very high-quality.
+Yet, even in that universe, I would still not want to engage in a project where I don't feel respected.
 And on my part, I can assure contributors that my own comments or review as a maintainer will always be human-generated versions of my own thoughts: these thoughts may certainly have been formed with the assistance of an LLM, but I will uphold my own side of this contract by engaging faithfully with the code.
 
 ## Avoid success at all costs
