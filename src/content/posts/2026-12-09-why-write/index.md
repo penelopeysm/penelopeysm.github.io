@@ -10,7 +10,7 @@ Outside of my work I still work on a lot of open-source software.
 The past month(ish) has been a real whirlwind in trying to get our 'new' probabilistic programming library, [Wren.jl](https://github.com/JuliaBayes/Wren.jl), ready for 'public release'.
 (The interested reader can find more about this in [the introductory blog post](https://juliabayes.org/news/posts/2026-12-01-announcing-wren/).)
 
-One of the things I'm most proud about is the fact that all of the documentation there was handwritten.
+One of the things I'm most proud of is the fact that all of the documentation there was handwritten.
 (The blog post above is as well.)
 This took a _lot_ of time, not least because I'm a pretty critical editor of my own writing (and others' writing, too...).
 Plenty of the code is also human-written, and anything that wasn't was human-designed or reviewed.
