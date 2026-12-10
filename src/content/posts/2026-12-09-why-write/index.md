@@ -44,7 +44,7 @@ So, this post is also partly written with the aim of starting to tease out some 
 My first proposition is intentionally carefully worded: I assert that *having a human in the loop* creates code of higher quality.
 That is to say, _a combined human plus LLM_ can do better code than just an LLM.
 
-There are already plenty of tasks on which where an LLM can do tasks way better or faster than a human.
+There are already plenty of tasks which an LLM can do way better or faster than a human.
 For example, making minimal reproducible examples, mechanical refactorings, or finding edge cases, are all things which modern LLMs excel at.
 Thus, I think it's futile and counterproductive to insist that _no_ LLM usage happen.
 Indeed, there are also plenty of joyless tasks for which it can often be better to use an LLM in order to free up human time for the more interesting tasks.
