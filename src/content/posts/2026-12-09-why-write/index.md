@@ -61,6 +61,7 @@ But the biggest flaw of 'vibe coding', in my opinion, is not even any of these i
 Apart from the most trivial features, it is rare in software for there to be an objectively best way to do something.
 Every approach has some kind of tradeoff.
 When I review a PR, for example, I *want* to see evidence that these alternatives were thought about.
+(Pro tip if you're applying to Jane Street: your interviewers will want to see this too.)
 Only by forcing ourselves to think about these questions, can we reach a principled, self-consistent, view of our own creation, where we justify the technical decisions we are making and thus have a basis on which to make future decisions.
 
 To this end, I think that good code requires _a human in the loop_: somebody who makes and can stand by their decisions.
