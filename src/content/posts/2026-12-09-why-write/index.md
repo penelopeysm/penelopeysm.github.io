@@ -74,7 +74,7 @@ By all means, _use the LLM to help you learn_, and bounce ideas off it; but you 
 
 ## Better environment
 
-The technical aspects of LLM usage are one part of it, but anyone who has done open-source in the age of AI will know that that is hardly the only part, and perhaps not even the main part.
+The technical aspects of LLM usage are one part of why I'm averse to them, but anyone who has done open-source in the age of AI will know that that is hardly the only part, and perhaps not even the main part.
 I complained about LLM prose being difficult to parse above, but that alone cannot account for the visceral frustration that I feel whenever I read docs that are obviously slop.
 (From various posts on Julia Discourse, it's clear that this topic also provokes similarly impassioned sentiments in other people.)
 
