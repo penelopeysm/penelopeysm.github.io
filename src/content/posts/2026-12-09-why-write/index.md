@@ -64,8 +64,9 @@ When I review a PR, for example, I *want* to see evidence that these alternative
 (Pro tip if you're applying to Jane Street: your interviewers will want to see this too.)
 Only by forcing ourselves to think about these questions, can we reach a principled, self-consistent, view of our own creation, where we justify the technical decisions we are making and thus have a basis on which to make future decisions.
 
-To this end, I think that good code requires _a human in the loop_: somebody who makes and can stand by their decisions.
+To this end, I think that good code requires _a human in the loop_: somebody who makes decisions and can justify and take responsibility for them.
 This is even if the implementation may have been done (perhaps even in large parts) with an LLM.
+In fact, human-written code can almost always benefit from being reviewed by an LLM prior to actually opening a pull request, as this is an easy way to surface considerations that the original writer might not have thought of.
 
 None of this is to exclude newer contributors who have not yet developed their own 'taste' in software.
 However, if you find yourself in this category, your aim should really be to develop that taste, so that you can go on to do better things yourself.
