@@ -82,7 +82,7 @@ That emotional response can only be explained by the fact that slop docs break a
 For example, it's not fun having a conversation with somebody who's not listening.
 Likewise, why should *I* spend my time parsing LLM docs, when *the other person* has clearly not spent the same effort in writing these docs down?
 
-I believe a lot of Discourse discourse about AI focuses too much on so-called 'objective' problems with AI, for example the poor quality of prose or the (very real) environmental and societal problems caused by AI, but shies away from attacking the real problem, which is that we don't like exchanges with asymmetrical effort levels.
+I believe a lot of Discourse discourse about AI focuses too much on so-called 'objective' problems with AI—for example the poor quality of prose, or the (very real) environmental and societal problems caused by AI—but shies away from attacking the real problem, which is that we don't like exchanges with asymmetrical effort levels.
 It's very nice to think that we can 'logic' our way through all disagreements, but I don't think that this is one of them.
 
 This problem is not new at all, in fact!
