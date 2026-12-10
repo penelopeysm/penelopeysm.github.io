@@ -114,7 +114,7 @@ However, if we take my previous two points as true, then `avoiding (success at a
 
 This is, in fact, a luxury that is afforded to Wren simply because it is the product of maintainers' free time.
 If Wren was part of an academic research group—as is the case for a lot of scientific software—then there would certainly be pressures to drive it in certain directions for the purposes of publishing papers or grants.
-Likewise, if it was part of work for me, I would certainly expect to be answerable to someone who needs to use the library.
+Likewise, if it was part of my day job, I would certainly expect to be answerable to someone who needed to use the library, and ultimately to the company's profitability.
 In such cases, there may indeed be compelling arguments for increased, and increasingly unsupervised, usage of LLMs.
 
 For this reason, I do not begrudge anybody who finds themselves in this situation and has to do it.
